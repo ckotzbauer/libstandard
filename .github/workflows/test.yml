@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:
-    uses: ckotzbauer/actions-toolkit/.github/workflows/toolkit-build-test.yml@fd699521fc995525d339964a82f6f781581bf471 # 0.57.0
+    uses: ckotzbauer/actions-toolkit/.github/workflows/toolkit-build-test.yml@f5a14d385a1f71e8120fd6568b8a85df921b6db3 # 0.58.3
     with:
       install-go: true
       install-goreleaser: true
